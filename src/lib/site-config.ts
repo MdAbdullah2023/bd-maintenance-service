@@ -39,7 +39,7 @@ export const siteConfig: SiteConfig = {
   emergencySupportBn: "রাজশাহী সিটির মধ্যে জরুরি প্রয়োজনে দ্রুত টেকনিশিয়ান সমন্বয়",
 
   // Online Presence
-  websiteUrl: "https://bd-maintenance-mdabdullah2023.civilmoss128.chatgpt.site",
+  websiteUrl: "https://mdabdullah2023.github.io/bd-maintenance-service",
   facebookPageUrl: "https://facebook.com",
 
   // Default pre-filled WhatsApp message

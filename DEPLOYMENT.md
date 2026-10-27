@@ -15,9 +15,9 @@ npm.cmd run build
 ```
 
 The Sites project and static output directory are recorded in
-`.openai/hosting.json`. The assigned hosting origin is:
+`.openai/hosting.json`. The deployed site URL is:
 
-https://bd-maintenance-mdabdullah2023.civilmoss128.chatgpt.site
+https://mdabdullah2023.github.io/bd-maintenance-service
 
 Deploy the generated `out/` directory, rather than the source, `node_modules/`
 or `.next/`. Local audit reports, backups, build output and environment files

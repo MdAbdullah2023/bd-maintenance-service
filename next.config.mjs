@@ -1,9 +1,13 @@
 /** @type {import('next').NextConfig} */
+const isGitHubPages = process.env.GITHUB_PAGES === "true";
+
 const nextConfig = {
   reactStrictMode: true,
   // Produce static hosting files only for the deployment build.
   output: process.env.STATIC_EXPORT === "true" ? "export" : undefined,
   trailingSlash: process.env.STATIC_EXPORT === "true",
+  basePath: isGitHubPages ? "/bd-maintenance-service" : undefined,
+  assetPrefix: isGitHubPages ? "/bd-maintenance-service/" : undefined,
   images: {
     remotePatterns: [
       {
