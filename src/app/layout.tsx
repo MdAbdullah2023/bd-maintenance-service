@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { MobileBottomBar } from "@/components/layout/MobileBottomBar";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
+import { MobileBottomBar } from "@/components/layout/MobileBottomBar";
 import { constructMetadata, buildLocalBusinessSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 
@@ -51,7 +51,7 @@ export default function RootLayout({
         <Navbar />
 
         {/* Main Page Content */}
-        <main className="flex-grow md:pb-0 pb-16">{children}</main>
+        <main className="flex-grow pb-16 md:pb-0">{children}</main>
 
         {/* Premium 4-Column Footer */}
         <Footer />
@@ -59,7 +59,7 @@ export default function RootLayout({
         {/* Floating WhatsApp Quick Contact Button */}
         <FloatingWhatsApp />
 
-        {/* Fixed Mobile Bottom Action Bar */}
+        {/* Modern Mobile App Bottom Navigation Bar */}
         <MobileBottomBar />
       </body>
     </html>
