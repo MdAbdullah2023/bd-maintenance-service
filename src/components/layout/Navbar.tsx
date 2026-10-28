@@ -193,11 +193,11 @@ export const Navbar: React.FC = () => {
             <div className="flex sm:hidden items-center gap-2">
               <a
                 href={getPhoneTelUrl()}
-                className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-emerald active:bg-brand-emerald-dark text-white text-xs font-bold font-bengali shadow-xs transition-transform active:scale-95"
+                className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-emerald active:bg-brand-emerald-dark text-white text-xs font-bold font-bengali shadow-xs transition-transform active:scale-95 whitespace-nowrap"
                 aria-label="সরাসরি কল করুন"
               >
-                <Phone className="w-3.5 h-3.5 fill-white" />
-                <span>কল দিন</span>
+                <Phone className="w-3.5 h-3.5 fill-white shrink-0" />
+                <span className="whitespace-nowrap">কল দিন</span>
               </a>
 
               <button
