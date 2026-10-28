@@ -1,4 +1,4 @@
-# [YOUR BRAND NAME] — Bangladeshi Home & Office Maintenance Service Website
+# BD Maintenance Service — Bangladeshi Home & Office Maintenance Service Website
 
 A complete, production-ready, premium Bangladeshi home and office maintenance service platform built with Next.js App Router, TypeScript, Tailwind CSS, Lucide React icons, and modern SEO architecture.
 
@@ -134,7 +134,7 @@ Open `src/lib/site-config.ts`. All company information is managed in this single
 
 ```typescript
 export const siteConfig: SiteConfig = {
-  brandName: "আপনার ব্র্যান্ডের নাম", // Replace placeholder with real brand name
+  brandName: "BD Maintenance Service",
   brandTaglineBn: "বাড়ি ও অফিসের বিশ্বস্ত মেইনটেন্যান্স ও টেকনিশিয়ান সার্ভিস",
   
   // Replace with real contact details

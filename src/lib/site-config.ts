@@ -7,8 +7,8 @@ import { SiteConfig } from "@/types/config";
  */
 export const siteConfig: SiteConfig = {
   // Brand details
-  brandName: "[YOUR BRAND NAME]",
-  brandTaglineBn: "রাজশাহীতে বাড়ি ও অফিসের বিশ্বস্ত মেইনটেন্যান্স ও টেকনিশিয়ান সার্ভিস",
+  brandName: "BD Maintenance Service",
+  brandTaglineBn: "রাজশাহীতে নির্ভরযোগ্য বাড়ি ও অফিসের মেইনটেন্যান্স ও টেকনিশিয়ান সার্ভিস",
   brandDescriptionBn:
     "AC, ইলেকট্রিক, গিজার, স্যানিটারি, প্লাম্বিং, সোলার সিস্টেম ও অন্যান্য হোম এবং অফিস মেইনটেন্যান্স কাজের জন্য রাজশাহীতে নির্ভরযোগ্য মিস্ত্রি সেবা। স্বচ্ছ মূল্য ও সরাসরি যোগাযোগের মাধ্যমে আমরা দ্রুত দক্ষ টেকনিশিয়ানের ব্যবস্থা করি।",
 
@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
   phoneDisplay: "01759-858135", // Human-readable format
   whatsappNumber: "8801759858135", // Numbers only for wa.me link
   whatsappDisplay: "01759-858135",
-  email: "support@example.com",
+  email: "bdmaintenanceservice@gmail.com",
   addressBn: "রাজশাহী, বাংলাদেশ (সরাসরি যোগাযোগ ও মিস্ত্রি সমন্বয় কেন্দ্র)",
 
   // Service Coverage (Configured exclusively for Rajshahi)
