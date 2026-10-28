@@ -12,11 +12,11 @@ export const siteConfig: SiteConfig = {
   brandDescriptionBn:
     "AC, ইলেকট্রিক, গিজার, স্যানিটারি, প্লাম্বিং, সোলার সিস্টেম ও অন্যান্য হোম এবং অফিস মেইনটেন্যান্স কাজের জন্য রাজশাহীতে নির্ভরযোগ্য মিস্ত্রি সেবা। স্বচ্ছ মূল্য ও সরাসরি যোগাযোগের মাধ্যমে আমরা দ্রুত দক্ষ টেকনিশিয়ানের ব্যবস্থা করি।",
 
-  // Contact details (Placeholders clearly marked)
-  phoneNumber: "+8801700000000", // E.164 format for tel: link
-  phoneDisplay: "+880 1700-000000 (হটলাইন)", // Human-readable format
-  whatsappNumber: "8801700000000", // Numbers only for wa.me link
-  whatsappDisplay: "+880 1700-000000",
+  // Contact details
+  phoneNumber: "+8801759858135", // E.164 format for tel: link
+  phoneDisplay: "01759-858135", // Human-readable format
+  whatsappNumber: "8801759858135", // Numbers only for wa.me link
+  whatsappDisplay: "01759-858135",
   email: "support@example.com",
   addressBn: "রাজশাহী, বাংলাদেশ (সরাসরি যোগাযোগ ও মিস্ত্রি সমন্বয় কেন্দ্র)",
 

@@ -2,8 +2,6 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
-  Phone,
-  MessageCircle,
   CheckCircle2,
   XCircle,
   AlertTriangle,
@@ -13,23 +11,21 @@ import {
   Clock,
   Wrench,
   MapPin,
+  Star,
 } from "lucide-react";
 import { ServiceItem } from "@/types/service";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Badge } from "@/components/ui/Badge";
-import { siteConfig, PRICING_DISCLAIMER_BN } from "@/lib/site-config";
-import { getWhatsAppUrl, getPhoneTelUrl } from "@/lib/whatsapp";
+import { PRICING_DISCLAIMER_BN } from "@/lib/site-config";
 import { servicesData } from "@/data/services";
 import { ServiceReviewsSection } from "@/components/reviews/ServiceReviewsSection";
-import { Star } from "lucide-react";
 
 interface ServiceDetailViewProps {
   service: ServiceItem;
 }
 
 export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ service }) => {
-  const whatsappUrl = getWhatsAppUrl(service.titleBn);
   const relatedServices = servicesData.filter((s) =>
     service.relatedServiceSlugs.includes(s.slug)
   );
@@ -37,7 +33,7 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ service })
   return (
     <article className="font-bengali pb-20">
       {/* Top Breadcrumb & Hero Banner */}
-      <section className="bg-white border-b border-slate-200/80 pt-4 pb-10">
+      <section className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 pt-4 pb-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
             items={[
@@ -76,27 +72,6 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ service })
               <p className="text-base sm:text-lg text-brand-text-secondary leading-relaxed">
                 {service.fullDescBn}
               </p>
-
-              {/* Direct Conversion Buttons */}
-              <div className="pt-2 flex flex-col sm:flex-row gap-2.5 sm:gap-3">
-                <a
-                  href={getPhoneTelUrl()}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-extrabold text-sm sm:text-base shadow-sm hover:shadow-emeraldGlow transition-all duration-200 active:scale-95 animate-pulse-subtle"
-                >
-                  <Phone className="w-4 h-4 sm:w-5 sm:h-5 fill-white" />
-                  <span>মিস্ত্রি পেতে কল করুন ({siteConfig.phoneDisplay})</span>
-                </a>
-
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm sm:text-base shadow-sm hover:shadow transition-all duration-200 active:scale-95"
-                >
-                  <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5 fill-white" />
-                  <span>WhatsApp-এ বিস্তারিত বলুন</span>
-                </a>
-              </div>
             </div>
 
             {/* Right Column: Featured Photography & Summary Card */}
@@ -357,41 +332,6 @@ export const ServiceDetailView: React.FC<ServiceDetailViewProps> = ({ service })
             </div>
           </section>
         )}
-
-        {/* Bottom Contact Callout */}
-        <section className="rounded-2xl bg-brand-navy text-white p-8 sm:p-10 text-center space-y-5 shadow-card">
-          <h2 className="text-2xl sm:text-3xl font-extrabold max-w-xl mx-auto leading-snug">
-            এই মুহূর্তে রাজশাহীতে {service.titleBn} সেবা প্রয়োজন?
-          </h2>
-          <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
-            আমাদের হটলাইনে ফোন করে সরাসরি কথা বলুন অথবা WhatsApp-এ মেসেজ দিয়ে দ্রুত মিস্ত্রি নিশ্চিত করুন।
-          </p>
-
-          <div className="hidden sm:flex flex-wrap items-center justify-center gap-4 pt-2">
-            <a
-              href={getPhoneTelUrl()}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-base shadow-sm transition-colors"
-            >
-              <Phone className="w-4 h-4 fill-white" />
-              <span>সরাসরি কল করুন ({siteConfig.phoneDisplay})</span>
-            </a>
-
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-base shadow-sm transition-colors"
-            >
-              <MessageCircle className="w-4 h-4 fill-white" />
-              <span>WhatsApp-এ লিখুন</span>
-            </a>
-          </div>
-
-          {/* Mobile helper notice (no duplicate stacked buttons) */}
-          <p className="sm:hidden text-xs text-brand-emerald-light font-semibold pt-1">
-            মিস্ত্রি বুক করতে নিচে স্থায়ী কল বা WhatsApp বাটনে চাপ দিন
-          </p>
-        </section>
       </div>
     </article>
   );

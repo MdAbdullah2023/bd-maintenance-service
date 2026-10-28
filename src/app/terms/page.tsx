@@ -11,9 +11,10 @@ export const metadata = constructMetadata({
 
 export default function TermsPage() {
   return (
-    <div className="bg-white py-12 font-bengali">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <Breadcrumbs items={[{ label: "শর্তাবলী" }]} />
+    <div className="py-10 sm:py-14 font-bengali">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white/90 backdrop-blur-sm p-6 sm:p-10 rounded-3xl border border-slate-200/80 shadow-soft space-y-8">
+          <Breadcrumbs items={[{ label: "শর্তাবলী" }]} />
 
         <div className="space-y-3 border-b border-slate-200 pb-6">
           <h1 className="text-3xl font-extrabold text-brand-navy">
@@ -55,5 +56,6 @@ export default function TermsPage() {
         </div>
       </div>
     </div>
+  </div>
   );
 }

@@ -2,7 +2,6 @@ import React from "react";
 import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { HowItWorks } from "@/components/home/HowItWorks";
-import { TrustBanner } from "@/components/home/TrustBanner";
 import { AlertCircle } from "lucide-react";
 import { PRICING_DISCLAIMER_BN } from "@/lib/site-config";
 
@@ -16,7 +15,7 @@ export const metadata = constructMetadata({
 export default function HowItWorksPage() {
   return (
     <>
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "কাজের নিয়ম" }]} />
 
@@ -61,8 +60,6 @@ export default function HowItWorksPage() {
           </div>
         </div>
       </div>
-
-      <TrustBanner />
     </>
   );
 }

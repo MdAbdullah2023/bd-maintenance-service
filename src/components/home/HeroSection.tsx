@@ -27,7 +27,7 @@ export const HeroSection: React.FC = () => {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#F0FDF4]/60 via-white to-slate-50/70 pt-5 pb-10 sm:pt-8 sm:pb-16 lg:pt-12 lg:pb-20 border-b border-slate-200/70 font-bengali">
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#F0FDF4]/60 via-white/40 to-transparent pt-5 pb-10 sm:pt-8 sm:pb-16 lg:pt-12 lg:pb-20 border-b border-slate-200/70 font-bengali">
       {/* Dynamic Background Glows */}
       <div className="absolute top-0 right-1/4 -mt-24 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute top-1/2 left-0 -ml-24 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />

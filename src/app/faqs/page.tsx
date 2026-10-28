@@ -3,7 +3,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Accordion } from "@/components/ui/Accordion";
 import { faqsData } from "@/data/faqs";
-import { TrustBanner } from "@/components/home/TrustBanner";
 
 export const metadata = constructMetadata({
   title: "সাধারণ জিজ্ঞাসা ও প্রশ্নোত্তর (FAQs)",
@@ -21,7 +20,7 @@ export default function FaqsPage() {
 
   return (
     <>
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "সাধারণ প্রশ্নোত্তর" }]} />
 
@@ -42,8 +41,6 @@ export default function FaqsPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 font-bengali">
         <Accordion items={accordionItems} />
       </div>
-
-      <TrustBanner />
     </>
   );
 }

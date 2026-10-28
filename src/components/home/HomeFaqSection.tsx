@@ -12,7 +12,7 @@ export const HomeFaqSection: React.FC = () => {
   }));
 
   return (
-    <section className="py-16 lg:py-20 bg-white border-b border-slate-200/60 font-bengali">
+    <section className="py-16 lg:py-20 bg-transparent border-b border-slate-200/60 font-bengali">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
           <span className="text-xs font-bold text-brand-emerald bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 uppercase tracking-wide">

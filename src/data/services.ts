@@ -208,7 +208,7 @@ export const servicesData: ServiceItem[] = [
     startingPrice: 500,
     startingPriceUnitBn: "থেকে শুরু",
     imageUrl:
-      "https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=800&q=80",
     imageAltBn: "ছাদে সোলার প্যানেল স্থাপন ও বিদ্যুৎ সংযোগ পরীক্ষা",
     popular: false,
     commonProblemsBn: [
@@ -242,7 +242,7 @@ export const servicesData: ServiceItem[] = [
     startingPrice: 350,
     startingPriceUnitBn: "থেকে শুরু",
     imageUrl:
-      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1584467735871-8e85353a8413?auto=format&fit=crop&w=800&q=80",
     imageAltBn: "পানির পাম্প ও মোটরের মেকানিক্যাল পার্টস সার্ভিসিং",
     popular: true,
     commonProblemsBn: [
@@ -281,7 +281,7 @@ export const servicesData: ServiceItem[] = [
     startingPrice: 350,
     startingPriceUnitBn: "থেকে শুরু",
     imageUrl:
-      "https://images.unsplash.com/photo-1558441719-755d95e09f58?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
     imageAltBn: "আইপিএস ব্যাকআপ ইনভার্টার ও ব্যাটারি ভোল্টেজ টেস্টিং",
     popular: true,
     commonProblemsBn: [

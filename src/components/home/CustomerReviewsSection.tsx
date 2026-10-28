@@ -42,7 +42,7 @@ export const CustomerReviewsSection: React.FC = () => {
   };
 
   return (
-    <section id="reviews" className="py-10 sm:py-16 lg:py-20 bg-white border-b border-slate-200/60 font-bengali scroll-mt-24">
+    <section id="reviews" className="py-10 sm:py-16 lg:py-20 bg-transparent border-b border-slate-200/60 font-bengali scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mb-8 sm:mb-12">

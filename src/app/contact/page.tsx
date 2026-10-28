@@ -16,7 +16,7 @@ export const metadata = constructMetadata({
 export default function ContactPage() {
   return (
     <>
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "যোগাযোগ" }]} />
 

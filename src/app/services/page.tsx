@@ -3,7 +3,6 @@ import { constructMetadata } from "@/lib/seo";
 import { servicesData } from "@/data/services";
 import { ServiceList } from "@/components/services/ServiceList";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { TrustBanner } from "@/components/home/TrustBanner";
 import { ShieldCheck } from "lucide-react";
 import { PRICING_DISCLAIMER_BN } from "@/lib/site-config";
 
@@ -17,7 +16,7 @@ export const metadata = constructMetadata({
 export default function ServicesPage() {
   return (
     <>
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "সকল সার্ভিসসমূহ" }]} />
 
@@ -48,9 +47,6 @@ export default function ServicesPage() {
         {/* Live Filterable Service List */}
         <ServiceList services={servicesData} showFilter={true} />
       </div>
-
-      {/* Direct Contact Banner */}
-      <TrustBanner />
     </>
   );
 }

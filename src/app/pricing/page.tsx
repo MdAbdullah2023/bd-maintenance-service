@@ -3,7 +3,6 @@ import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PricingDirectory } from "@/components/pricing/PricingDirectory";
 import { pricingData } from "@/data/pricing";
-import { TrustBanner } from "@/components/home/TrustBanner";
 import { ShieldAlert, CheckCircle2 } from "lucide-react";
 
 export const metadata = constructMetadata({
@@ -17,7 +16,7 @@ export default function PricingPage() {
   return (
     <>
       {/* Header Header */}
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "স্বচ্ছ মূল্যতালিকা" }]} />
 
@@ -39,9 +38,6 @@ export default function PricingPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <PricingDirectory items={pricingData} />
       </div>
-
-      {/* Trust & Direct Contact Banner */}
-      <TrustBanner />
     </>
   );
 }

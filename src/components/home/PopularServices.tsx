@@ -9,7 +9,7 @@ export const PopularServices: React.FC = () => {
   const popularServices = servicesData.filter((s) => s.popular).slice(0, 6);
 
   return (
-    <section className="py-10 sm:py-16 lg:py-20 bg-white border-b border-slate-200/60 font-bengali">
+    <section className="py-10 sm:py-16 lg:py-20 bg-transparent border-b border-slate-200/60 font-bengali">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-3 sm:gap-4">
           <div className="space-y-1.5 sm:space-y-2 max-w-xl">

@@ -2,7 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { constructMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { TrustBanner } from "@/components/home/TrustBanner";
 import {
   ShieldCheck,
   Target,
@@ -23,7 +22,7 @@ export const metadata = constructMetadata({
 export default function AboutPage() {
   return (
     <>
-      <div className="bg-white border-b border-slate-200/80 py-8">
+      <div className="bg-white/50 backdrop-blur-sm border-b border-slate-200/80 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 font-bengali">
           <Breadcrumbs items={[{ label: "আমাদের সম্পর্কে" }]} />
 
@@ -141,8 +140,6 @@ export default function AboutPage() {
           </div>
         </section>
       </div>
-
-      <TrustBanner />
     </>
   );
 }

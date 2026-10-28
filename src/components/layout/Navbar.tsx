@@ -3,19 +3,78 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Phone, MessageCircle, Menu, X, ShieldCheck, MapPin } from "lucide-react";
+import {
+  Phone,
+  MessageCircle,
+  Menu,
+  X,
+  ShieldCheck,
+  MapPin,
+  Home,
+  Wrench,
+  Receipt,
+  Sparkles,
+  Users2,
+  HelpCircle,
+  PhoneCall,
+  Clock,
+  ChevronRight,
+} from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 import { getWhatsAppUrl, getPhoneTelUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
-  { href: "/", label: "হোম" },
-  { href: "/services", label: "সার্ভিসসমূহ" },
-  { href: "/pricing", label: "মূল্যতালিকা" },
-  { href: "/how-it-works", label: "কাজের নিয়ম" },
-  { href: "/about", label: "আমাদের সম্পর্কে" },
-  { href: "/faqs", label: "প্রশ্নোত্তর" },
-  { href: "/contact", label: "যোগাযোগ" },
+  {
+    href: "/",
+    label: "হোম",
+    subtitle: "মূল পাতা ও শীর্ষ সেবাসমূহ",
+    icon: Home,
+    color: "bg-blue-50 text-blue-600 border-blue-100",
+  },
+  {
+    href: "/services",
+    label: "সার্ভিসসমূহ",
+    subtitle: "১০টি প্রধান ক্যাটাগরি",
+    badge: "১০টি সেবা",
+    icon: Wrench,
+    color: "bg-emerald-50 text-brand-emerald border-emerald-100",
+  },
+  {
+    href: "/pricing",
+    label: "মূল্যতালিকা",
+    subtitle: "স্বচ্ছ ও সাশ্রয়ী চার্জের ধারণা",
+    icon: Receipt,
+    color: "bg-amber-50 text-amber-600 border-amber-100",
+  },
+  {
+    href: "/how-it-works",
+    label: "কাজের নিয়ম",
+    subtitle: "সহজ ৪টি ধাপে মিস্ত্রি সেবা",
+    icon: Sparkles,
+    color: "bg-teal-50 text-teal-600 border-teal-100",
+  },
+  {
+    href: "/about",
+    label: "আমাদের সম্পর্কে",
+    subtitle: "রাজশাহীতে বিশ্বস্ত সেবার অঙ্গীকার",
+    icon: Users2,
+    color: "bg-indigo-50 text-indigo-600 border-indigo-100",
+  },
+  {
+    href: "/faqs",
+    label: "প্রশ্নোত্তর",
+    subtitle: "সাধারণ প্রশ্নের স্পষ্ট সমাধান",
+    icon: HelpCircle,
+    color: "bg-cyan-50 text-cyan-600 border-cyan-100",
+  },
+  {
+    href: "/contact",
+    label: "যোগাযোগ",
+    subtitle: "হটলাইনে সরাসরি কথা বলুন",
+    icon: PhoneCall,
+    color: "bg-rose-50 text-rose-600 border-rose-100",
+  },
 ];
 
 export const Navbar: React.FC = () => {
@@ -57,7 +116,7 @@ export const Navbar: React.FC = () => {
           "sticky top-0 z-50 w-full transition-all duration-200 border-b relative",
           isScrolled
             ? "bg-white/95 backdrop-blur-md shadow-sm border-slate-200/80 py-2 sm:py-2.5"
-            : "bg-white border-slate-100 py-2.5 sm:py-3"
+            : "bg-white/85 backdrop-blur-md border-slate-200/60 py-2.5 sm:py-3"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -156,57 +215,95 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Drawer Navigation */}
         {isOpen && (
-          <div className="lg:hidden absolute inset-x-0 top-full bg-white border-b border-slate-200 shadow-2xl transition-all duration-200 z-50 animate-fade-in max-h-[calc(100vh-70px)] overflow-y-auto">
-            <div className="px-5 pt-4 pb-8 space-y-2 font-bengali">
-              {/* Quick Prompt */}
-              <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950 text-center font-medium">
-                কোনো কিছু বুঝতে সমস্যা হলে সরাসরি নিচের সবুজ বাটনে চাপ দিন
+          <div className="lg:hidden absolute inset-x-0 top-full bg-white/95 backdrop-blur-xl border-b border-slate-200/90 shadow-2xl transition-all duration-200 z-50 animate-fade-in max-h-[calc(100vh-70px)] overflow-y-auto">
+            <div className="px-4 py-4 space-y-2 font-bengali">
+              {/* Drawer Sub-Header */}
+              <div className="flex items-center justify-between pb-2.5 border-b border-slate-100 px-1">
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                  মেনু নেভিগেশন
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-brand-emerald bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-100">
+                  <span className="w-1.5 h-1.5 rounded-full bg-brand-emerald animate-pulse" />
+                  রাজশাহী সিটি
+                </span>
               </div>
 
-              {/* Mobile Drawer Contact Buttons */}
-              <div className="pt-2 pb-2 space-y-2.5">
-                <a
-                  href={getPhoneTelUrl()}
-                  className="w-full flex items-center justify-center gap-2.5 px-4 py-3.5 bg-brand-emerald text-white rounded-xl font-bold shadow-md text-base"
-                >
-                  <Phone className="w-5 h-5 fill-white animate-pulse" />
-                  <span>ফোন করুন ({siteConfig.phoneDisplay})</span>
-                </a>
-
-                <a
-                  href={getWhatsAppUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2.5 px-4 py-3.5 bg-[#25D366] text-white rounded-xl font-bold shadow-sm text-base"
-                >
-                  <MessageCircle className="w-5 h-5 fill-white" />
-                  <span>WhatsApp-এ মেসেজ দিন</span>
-                </a>
-              </div>
-
-              <div className="border-t border-slate-100 pt-3 space-y-1">
+              {/* Rich Menu Links */}
+              <div className="space-y-1.5 pt-1">
                 {NAV_LINKS.map((link) => {
                   const isActive = pathname === link.href;
+                  const Icon = link.icon;
                   return (
                     <Link
                       key={link.href}
                       href={link.href}
                       className={cn(
-                        "block px-4 py-3 rounded-lg text-base font-semibold transition-colors",
+                        "group flex items-center justify-between p-2.5 sm:p-3 rounded-2xl border transition-all duration-200 active:scale-[0.99]",
                         isActive
-                          ? "bg-brand-emerald-surface text-brand-emerald"
-                          : "text-brand-navy hover:bg-slate-50"
+                          ? "bg-emerald-50/90 border-emerald-200/90 shadow-xs"
+                          : "bg-white/80 hover:bg-white active:bg-slate-50 border-slate-200/60 shadow-xs"
                       )}
                     >
-                      {link.label}
+                      <div className="flex items-center gap-3">
+                        <div
+                          className={cn(
+                            "w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center flex-shrink-0 border shadow-xs transition-transform duration-200 group-hover:scale-105",
+                            link.color
+                          )}
+                        >
+                          <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
+                        </div>
+                        <div className="flex flex-col text-left">
+                          <span
+                            className={cn(
+                              "text-sm font-bold leading-tight",
+                              isActive
+                                ? "text-brand-emerald"
+                                : "text-brand-navy group-hover:text-brand-emerald transition-colors"
+                            )}
+                          >
+                            {link.label}
+                          </span>
+                          <span className="text-[11px] text-slate-400 leading-tight mt-0.5">
+                            {link.subtitle}
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-2">
+                        {link.badge && (
+                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200/60">
+                            {link.badge}
+                          </span>
+                        )}
+                        <ChevronRight
+                          className={cn(
+                            "w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5",
+                            isActive ? "text-brand-emerald" : "text-slate-300 group-hover:text-brand-navy"
+                          )}
+                        />
+                      </div>
                     </Link>
                   );
                 })}
               </div>
 
-              <p className="text-xs text-center text-brand-text-secondary pt-3">
-                রাজশাহী সিটি সার্ভিস সময়: {siteConfig.businessHoursBn}
-              </p>
+              {/* Service Info Strip */}
+              <div className="mt-3 p-3 rounded-2xl bg-slate-50/90 border border-slate-200/70 flex items-center justify-between text-xs text-brand-text-secondary">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 rounded-lg bg-emerald-50 text-brand-emerald flex items-center justify-center flex-shrink-0">
+                    <Clock className="w-3.5 h-3.5" />
+                  </div>
+                  <div className="flex flex-col">
+                    <span className="font-bold text-brand-navy text-[11px]">সার্ভিস সময়</span>
+                    <span className="text-[10px] text-slate-500">{siteConfig.businessHoursBn}</span>
+                  </div>
+                </div>
+                <div className="flex items-center gap-1 text-[11px] font-semibold text-brand-emerald bg-white px-2 py-1 rounded-xl border border-slate-200/80 shadow-xs">
+                  <MapPin className="w-3 h-3 text-brand-emerald" />
+                  <span>সদর ও সংলগ্ন</span>
+                </div>
+              </div>
             </div>
           </div>
         )}

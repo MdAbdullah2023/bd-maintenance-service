@@ -30,7 +30,7 @@ export const TrustHighlights: React.FC = () => {
   ];
 
   return (
-    <section className="bg-white border-b border-slate-200/60 py-6 sm:py-8 font-bengali">
+    <section className="bg-transparent border-b border-slate-200/60 py-6 sm:py-8 font-bengali">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
           {highlights.map((item, idx) => {
@@ -38,7 +38,7 @@ export const TrustHighlights: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="p-4 sm:p-5 rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 hover:border-emerald-200 transition-all duration-300 hover:shadow-soft flex items-start gap-3.5 group"
+                className="p-4 sm:p-5 rounded-2xl bg-white/85 hover:bg-white border border-slate-200/80 hover:border-emerald-200 transition-all duration-300 hover:shadow-soft flex items-start gap-3.5 group"
               >
                 <div
                   className={`w-11 h-11 rounded-xl ${item.iconColor} flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-200 shadow-xs`}

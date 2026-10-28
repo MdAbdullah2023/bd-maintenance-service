@@ -138,10 +138,10 @@ export const siteConfig: SiteConfig = {
   brandTaglineBn: "বাড়ি ও অফিসের বিশ্বস্ত মেইনটেন্যান্স ও টেকনিশিয়ান সার্ভিস",
   
   // Replace with real contact details
-  phoneNumber: "+8801700000000",        // For tel: links (E.164 format)
-  phoneDisplay: "+880 1700-000000",       // For visual display
-  whatsappNumber: "8801700000000",       // Numbers only for wa.me links
-  whatsappDisplay: "+880 1700-000000",
+  phoneNumber: "+8801759858135",        // For tel: links (E.164 format)
+  phoneDisplay: "01759-858135",          // For visual display
+  whatsappNumber: "8801759858135",       // Numbers only for wa.me links
+  whatsappDisplay: "01759-858135",
   email: "support@yourdomain.com",
   addressBn: "রাজশাহী, বাংলাদেশ",
 

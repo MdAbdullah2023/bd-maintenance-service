@@ -4,10 +4,8 @@ import { TrustHighlights } from "@/components/home/TrustHighlights";
 import { PopularServices } from "@/components/home/PopularServices";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
-import { PricingPreview } from "@/components/home/PricingPreview";
 import { HomeFaqSection } from "@/components/home/HomeFaqSection";
 import { CustomerReviewsSection } from "@/components/home/CustomerReviewsSection";
-import { TrustBanner } from "@/components/home/TrustBanner";
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata = constructMetadata({
@@ -35,17 +33,11 @@ export default function HomePage() {
       {/* 5. Why Choose Us: Service Principles */}
       <WhyChooseUs />
 
-      {/* 6. Transparent Pricing Preview & Official Disclaimer */}
-      <PricingPreview />
-
-      {/* 7. Frequently Asked Questions Preview */}
+      {/* 6. Frequently Asked Questions Preview */}
       <HomeFaqSection />
 
-      {/* 8. Interactive Customer Reviews & Rating Section */}
+      {/* 7. Interactive Customer Reviews & Rating Section */}
       <CustomerReviewsSection />
-
-      {/* 9. Bottom Conversion Trust Banner */}
-      <TrustBanner />
     </>
   );
 }

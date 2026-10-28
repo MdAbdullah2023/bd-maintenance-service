@@ -43,7 +43,7 @@ export const WhyChooseUs: React.FC = () => {
   ];
 
   return (
-    <section className="py-10 sm:py-16 lg:py-20 bg-white border-b border-slate-200/60 font-bengali">
+    <section className="py-10 sm:py-16 lg:py-20 bg-transparent border-b border-slate-200/60 font-bengali">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-14 space-y-2.5">
