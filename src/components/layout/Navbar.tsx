@@ -112,11 +112,10 @@ export const Navbar: React.FC = () => {
       </div>
 
       <header
+        style={{ position: "sticky", top: 0 }}
         className={cn(
-          "sticky top-0 z-50 w-full transition-all duration-200 border-b relative",
-          isScrolled
-            ? "bg-white/95 backdrop-blur-md shadow-sm border-slate-200/80 py-2 sm:py-2.5"
-            : "bg-white/85 backdrop-blur-md border-slate-200/60 py-2.5 sm:py-3"
+          "sticky top-0 z-50 w-full transition-all duration-200 border-b border-slate-200/80 bg-white",
+          isScrolled ? "shadow-sm py-2 sm:py-2.5" : "py-2.5 sm:py-3"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -124,17 +123,20 @@ export const Navbar: React.FC = () => {
             {/* Brand Logo / Wordmark */}
             <Link
               href="/"
-              className="flex items-center gap-2 sm:gap-2.5 group focus:outline-none"
+              className="flex items-center gap-2.5 group focus:outline-none"
               aria-label={`${siteConfig.brandName} হোমপেজ`}
             >
-              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-navy to-brand-navy-light flex items-center justify-center text-white shadow-sm border border-brand-navy/20 group-hover:scale-105 transition-transform duration-200 flex-shrink-0">
-                <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-brand-emerald-light" />
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-navy flex items-center justify-center text-white shadow-sm border border-brand-navy/30 group-hover:scale-105 transition-transform duration-200 flex-shrink-0">
+                <ShieldCheck className="w-6 h-6 text-brand-emerald-light" />
               </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-base sm:text-xl text-brand-navy tracking-tight leading-tight group-hover:text-brand-emerald transition-colors">
-                  {siteConfig.brandName}
+              <div className="flex flex-col leading-tight">
+                <span className="font-extrabold text-sm sm:text-base text-brand-navy tracking-tight leading-tight group-hover:text-brand-emerald transition-colors">
+                  BD Maintenance
                 </span>
-                <span className="text-[10px] sm:text-[11px] text-brand-emerald font-semibold tracking-normal font-bengali">
+                <span className="font-extrabold text-sm sm:text-base text-brand-navy tracking-tight leading-tight group-hover:text-brand-emerald transition-colors">
+                  Service
+                </span>
+                <span className="text-[10px] sm:text-[11px] text-brand-emerald font-bold tracking-normal font-bengali mt-0.5">
                   রাজশাহী সিটি সার্ভিস
                 </span>
               </div>
@@ -152,10 +154,10 @@ export const Navbar: React.FC = () => {
                     key={link.href}
                     href={link.href}
                     className={cn(
-                      "px-3 py-2 text-sm font-semibold rounded-lg transition-colors duration-150",
+                      "px-3 py-2 text-sm font-semibold rounded-xl transition-colors duration-150",
                       isActive
-                        ? "text-brand-emerald bg-brand-emerald-surface/60 font-bold"
-                        : "text-brand-text hover:text-brand-navy hover:bg-slate-50"
+                        ? "text-brand-emerald bg-brand-emerald-surface font-bold shadow-xs"
+                        : "text-brand-navy hover:text-brand-emerald hover:bg-slate-50"
                     )}
                   >
                     {link.label}
@@ -172,7 +174,7 @@ export const Navbar: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp-এ মেসেজ পাঠান"
-                className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 text-sm font-medium text-emerald-900 bg-[#E7F6F1] hover:bg-[#d8f0e8] hover:scale-[1.02] active:scale-95 rounded-xl transition-all duration-200 border border-emerald-300 shadow-xs"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-bold text-emerald-900 bg-[#E7F6F1] hover:bg-[#d8f0e8] hover:scale-[1.02] active:scale-95 rounded-2xl transition-all duration-200 border border-emerald-300/80 shadow-xs"
               >
                 <MessageCircle className="w-4 h-4 text-brand-emerald fill-brand-emerald" />
                 <span className="font-bengali font-bold">WhatsApp</span>
@@ -182,7 +184,7 @@ export const Navbar: React.FC = () => {
               <a
                 href={getPhoneTelUrl()}
                 aria-label={`কল করুন: ${siteConfig.phoneDisplay}`}
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-bold text-white bg-brand-emerald hover:bg-brand-emerald-dark hover:scale-[1.02] active:scale-95 rounded-xl shadow-sm hover:shadow-emeraldGlow transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-emerald"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-brand-emerald hover:bg-brand-emerald-dark hover:scale-[1.02] active:scale-95 rounded-2xl shadow-sm hover:shadow-emeraldGlow transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-emerald"
               >
                 <Phone className="w-4 h-4 fill-white" />
                 <span className="font-bengali">মিস্ত্রি ডাকতে কল করুন</span>

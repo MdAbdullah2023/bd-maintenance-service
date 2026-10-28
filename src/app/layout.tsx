@@ -33,7 +33,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-[#F8FAF7] text-brand-text font-sans antialiased selection:bg-brand-emerald selection:text-white relative">
+      <body className="min-h-screen flex flex-col bg-[#F8FAF7] text-brand-text font-sans antialiased selection:bg-brand-emerald selection:text-white">
         {/* Dynamic Global Ambient Glows & Mixed Background Effect (matching Hero) */}
         <div className="fixed inset-0 pointer-events-none z-[-1] overflow-hidden" aria-hidden="true">
           {/* Subtle multi-gradient mesh base */}
